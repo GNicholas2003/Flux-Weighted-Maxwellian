@@ -268,15 +268,16 @@ vy = 1
 x_new = x0
 y_new = y0
 length = []
-for i in range(0, 10): #Anzahl reflektionen
+for i in range(0, 10000): #Anzahl reflektionen
     kB = 1
     vn = np.random.rayleigh(scale=np.sqrt(kB * 1))
     vt = np.random.normal(loc=0, scale=np.sqrt(kB * 1))
-    vx = vn #Noch nicht korrekt
-    vy = vt #Noch nicht korrekt
+    vx = -vn*(x_new%2-1)-vt*(1-(x_new%2-1)**2)**0.5 
+    vy = -vn*(1-(x_new%2-1)**2)**0.5+vt*(x_new%2-1) 
 
     #Hier werden die Funktionen für den Schnittpunkt aufgerufen. Abhängig von Startposition wird 
     #rechter oder linker Kreis gewählt. 
+
     if x_new > 0:
         x, y = rechter_Kreis(x_new, y_new, vx, vy) 
     else:
@@ -288,6 +289,7 @@ for i in range(0, 10): #Anzahl reflektionen
     x_new = x
     y_new = y
 print(np.std(length, ddof=1).round(3)) #Berechnung der Standardabweichung 
+
 # Task 3
 
 
