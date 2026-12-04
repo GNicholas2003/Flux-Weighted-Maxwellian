@@ -1,7 +1,7 @@
 # Task 1
 
 import numpy as np
-
+import random as rng
 # Boltzmann constant
 kB = 1.0
 
@@ -194,6 +194,12 @@ print("\nTest passed: normal velocity is positive!")
 
 
 # Task 3
+
+d=0.1
+T_c=1.0
+T_h=2.0
+alpha=rng.uniform(0,1)
+
 
 
 # Task 4

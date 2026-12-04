@@ -63,17 +63,17 @@ Remark: The same result you'd obtain if you consider a single circular urn at te
 Now study the two-urn system with hole diameter $d=0.1$, where the cold urn wall is at temperature $T_C=1$, and the hot urn wall at temperature $T_H = 2$, while $\alpha$ takes values between 0 and 1. Let particles start at the center of the system with velocities drawn from the bulk Maxwellian with $T=(T_C+T_H)/2$. Then measure the stationary mean speeds $\langle s\rangle_C$, $\langle s\rangle_H$, and mean squared speeds $\langle s^2\rangle_C$, $\langle s^2\rangle_H$ in the two urns C and H separately and plot the result versus $\alpha$. Discuss the cases of $\alpha=0$ and $\alpha=1$ to understand these limits. Compare your result with a theoretical prediction 
 
 $$\frac{\langle s\rangle_C}{\langle s\rangle_H} = \frac{\alpha^{-1}+(c_t+\alpha^{-1}) \sqrt{T_C/T_H}}{c_t + \alpha^{-1} + \langle c\rangle  \sqrt{T_C/T_H}}, \qquad c_t = \frac{2\pi}{d} - 1$$
-
+c=1\ $\alpha$
 ## Task 4
 
 Using data from task 4, evaluate 
-
-$$\frac{\langle s^2\rangle_C}{\langle s\rangle_C}\quad{\rm and}\quad\frac{\langle s^2\rangle_H}{\langle s\rangle_H}$$
+$$ \frac{\langle s^2\rangle_C}{\langle s\rangle_C}\quad{\rm and}\quad\frac{\langle s^2\rangle_H}{\langle s\rangle_H} $$
 
 as function of $\alpha$, and verify if these ratios are different or identical to the ratios of moments we provided above.  
 From kinetic theory it follows that these ratios are proportional to the pressures $p_C$ and $p_H$ in the cold and hot urns, respectively. You are hence in the position to evaluate the pressure ratio 
 
-$$\frac{p_C(\alpha,T_C/T_H)}{p_H(\alpha,T_C/T_H)}$$ 
+$ \frac{p_C(\alpha,T_C/T_H)}{p_H(\alpha,T_C/T_H)} $ 
+
 
 as function of $T_C/T_H$ and $\alpha$, by redoing task 3 at temperatures $T_H=1,2,5,10,20$ and many $\alpha$, and then evaluate the $\alpha$-dependent exponent $\gamma(\alpha)$ in the relationship 
 
