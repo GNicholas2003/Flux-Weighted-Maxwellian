@@ -11,7 +11,7 @@ for i in range(0, 10000):
     # It follows a Gaussian distribution
     vt = np.random.normal(loc=0, scale=np.sqrt(kB * 1))
     A.append(vn**2+vt**2)
-print(np.std(A, ddof=1).round(3))
+print(np.mean(A).round(3))
 #The standard deviation is smaller than 1. It's about the standard deviation of a normalized gauss function. 
 #So the deviation comes from the tangential component and the normal component is constant. 
 
